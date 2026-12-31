@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Солнце, с Новым годом</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Marck+Script&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Стили лежат в файле style.css -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button class="snowbtn" id="snowBtn" type="button">Выключить снег</button>
+
+<!-- 1. ГЛАВНЫЙ ЭКРАН -->
+<section class="hero">
+  <div class="rv">
+    <!-- ЗАГОЛОВОК И ПОДЗАГОЛОВОК: меняйте тексты здесь -->
+    <h1>Каена,<em>с Новым годом</em></h1>
+    <p>Это маленький зимний уголок, который я собрал только для тебя.</p>
+    <a class="btn" href="#why">Открыть сюрприз</a>
+  </div>
+  <div class="frame rv" id="slider" role="group" aria-roledescription="слайдер" aria-label="Фото">
+    <!-- ФОТО СЛАЙДЕРА: список HERO_PHOTOS в файле script.js -->
+    <div class="track" id="track"></div>
+    <button class="nav prev" type="button" aria-label="Предыдущее фото">&#8249;</button>
+    <button class="nav next" type="button" aria-label="Следующее фото">&#8250;</button>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<!-- 2. ЗА ЧТО ТЫ МНЕ ТАК ДОРОГА -->
+<section id="why">
+  <h2 class="rv">За что ты мне так дорога</h2>
+  <p class="lead rv">Шесть вещей, которые я замечаю в тебе и за которые тебе благодарен.</p>
+  <div class="grid">
+    <!-- КАРТОЧКИ: меняйте заголовок (h3) и текст (p) -->
+    <article class="q rv"><h3>Рядом с тобой я нужен</h3><p>Ты подарила мне простое и редкое ощущение: что я кому-то по-настоящему важен. Это многое изменило.</p></article>
+    <article class="q rv"><h3>Ты приходишь, когда тяжело</h3><p>Ты поддерживала, переживала и появлялась именно тогда, когда мне было плохо. Не по обязанности, а потому что ты такая.</p></article>
+    <article class="q rv"><h3>Твой голос</h3><p>Его правда хочется слушать. После разговоров с тобой становится спокойнее и теплее.</p></article>
+    <article class="q rv"><h3>Твой характер</h3><p>Ты весёлая, оптимистичная, с отличным чувством юмора. С тобой даже серый день перестаёт быть серым.</p></article>
+    <article class="q rv"><h3>Ум и честность</h3><p>С тобой всегда легко и по-настоящему. Ты умная и милая, всегда честная, хоть и врёшь что не такая, как я тебя описываю хихи).</p></article>
+    <article class="q rv"><h3>Твоя доброта</h3><p>Ты всегда готова помочь, и делаешь это тихо, без громких слов. Я это вижу и очень ценю.</p></article>
+  </div>
+</section>
+
+<!-- 3. ЗИМНИЕ КАДРЫ И МОМЕНТЫ -->
+<section id="gallery">
+  <h2 class="rv">Что вспомнить</h2>
+  <p class="lead rv">Нажми на карточку, чтобы открыть её крупнее.</p>
+  <div class="gal" id="gal"></div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><div id="lbBox"></div></div>
+
+<!-- 4. НОВОГОДНИЕ КУПОНЫ -->
+<section id="coupons">
+  <h2 class="rv">Новогодние купоны</h2>
+  <p class="lead rv">Активируй любой, когда захочешь.</p>
+  <div class="grid" id="cps"></div>
+</section>
+
+<!-- 5. ПИСЬМО -->
+<section id="letter">
+  <div class="letter rv">
+    <h2>Письмо</h2>
+    <!-- ТЕКСТ ПИСЬМА: правьте абзацы ниже -->
+    <p>Каечка, этот год подходит к концу, и мне захотелось сказать тебе спасибо за то что ты есть, и за всё.</p>
+    <p>Спасибо за поддержку. За то, что переживала и приходила, когда мне было тяжело. Я не забуду, как это было важно.</p>
+    <p>Спасибо за твой голос, от которого становится спокойнее, и за чувство юмора, которое умеет всё вернуть на место. Спасибо за честность, с тобой я могу быть собой.</p>
+    <p>Ты добрая, умная и тёплая, и рядом с тобой я чувствую, что нужен. Это дорогого стоит.</p>
+    <p>Поэтому я забираю тебя с собой в Новый год, ведь ты и есть мой главный подарок.</p>
+    <p class="sign">Твой Зайчик</p>
+  </div>
+</section>
+<footer>С Новым годом, Каечка</footer>
+
+<!-- Скрипты и настройки (фото, купоны, подписи) лежат в файле script.js -->
+<script src="script.js"></script>
+</body>
+</html>
